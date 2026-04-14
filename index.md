@@ -16,3 +16,4 @@ I don’t share proprietary systems, customer data, or internal company informat
 - [AI as a Critical Thinking Partner (Not Just a Tool)](/ai-as-a-critical-thinking-partner)
 - [When AI Made My Thinking Worse (But Also Made Me Realise Something)](/when-ai-made-my-thinking-worse)
 - [My Founding Truth](/founding-truth)
+- [The Loop I keep Returning To](/the-loop-i-keep-returning-to)
