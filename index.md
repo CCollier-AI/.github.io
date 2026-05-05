@@ -17,3 +17,4 @@ I don’t share proprietary systems, customer data, or internal company informat
 - [When AI Made My Thinking Worse (But Also Made Me Realise Something)](/when-ai-made-my-thinking-worse)
 - [My Founding Truth](/founding-truth)
 - [The Loop I keep Returning To](/the-loop-i-keep-returning-to)
+- [Lions, Tigers and Bears, Oh My! How The Wizard of Oz Aligns Governance, Leadership and Strategy](/lions-tigers-bears-how-the-wizard-of-oz-aligns-governance-leadership-and-strategy)
